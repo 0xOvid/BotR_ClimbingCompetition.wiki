@@ -6,8 +6,9 @@ The admin page allows for the uploading of routes and user/password lists in the
 The app was specifically made for the 2025 Bornholm on the rocks climbing competition.
 
 # Wiki
-- Quick demonstration
-- Installation and startup
-- Debugging and Error handling
+- [Admin Guide](https://github.com/0xOvid/BotR_ClimbingCompetition/wiki/Admin-Guide)
+- [User Guide](https://github.com/0xOvid/BotR_ClimbingCompetition/wiki/User-Guide)
+- [Installation and Startup](https://github.com/0xOvid/BotR_ClimbingCompetition/wiki/Installation-and-Startup)
+- [The Setup Script: make.sh](https://github.com/0xOvid/BotR_ClimbingCompetition/wiki/The-Setup-Script:-make.sh)
 
 If you encounter any problems be sure to create an issue an I will try to fix it when time permits.
