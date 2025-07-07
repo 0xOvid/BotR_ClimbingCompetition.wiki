@@ -11,6 +11,8 @@ From here we need to create some accounts for our users
 
 ![image](https://github.com/user-attachments/assets/837a91dc-5c26-4a99-b4df-c3d95dbe6663)
 
+**NOTE: If you do not enter a number of users to generate the application will throw an error**
+
 Once the users has been generated the file can be uploaded to the application.
 
 ![image](https://github.com/user-attachments/assets/20ed3a6a-9d03-4e7d-89b9-3ef68716eec6)
