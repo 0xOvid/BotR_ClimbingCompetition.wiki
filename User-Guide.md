@@ -8,6 +8,7 @@ First up you will have been provided with a username and password by one of the 
 
 # Login
 Now you can login to the application
+
 ![image](https://github.com/user-attachments/assets/96d6cc3f-d6ab-4e7d-8722-b5ade03c7b7e)
 
 Once logged in, you will be presented with the main interface.
@@ -17,6 +18,7 @@ Here you can enter your personal information, enter what routes you have climbed
 
 # Update user info
 Clicking the bar "Climber/deltager info" will allow you to enter personal information about you and your team:
+
 ![image](https://github.com/user-attachments/assets/35bc924d-f78b-4c77-95ad-be26df3844a3)
 
 ![image](https://github.com/user-attachments/assets/eb0d24b4-39e9-48de-8f88-20a67e1996d7)
